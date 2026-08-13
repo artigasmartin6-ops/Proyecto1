@@ -16,36 +16,30 @@ class app1 extends StatelessWidget {
         appBar: AppBar(
           backgroundColor: Colors.cyanAccent,
           foregroundColor: Colors.black,
-          title: Text("Projeto1", style: TextStyle(
-            fontSize: 40.0
-          ),),
+          title: Text("Projeto1", style: TextStyle(fontSize: 40.0)),
           centerTitle: true,
+        ),
+        body: Row(
+          children: [
+            Text(
+              "Conteudo1",
+              style: TextStyle(fontSize: 30.2, color: Colors.green),
+            ),
 
+            Text(
+              "Conteudo2",
+              style: TextStyle(fontSize: 30.2, color: Colors.green),
+            ),
 
+            Column(
+              mainAxisAlignment: MainAxisAlignment.center,
 
-          ),
-          body: Row(
-children: [
-  Text("Conteudo1", style: TextStyle(
-     fontSize: 30.2,
-     color: Colors.green
-
-  )
-  )
-
-
-
-   
-
-],
-
-          )
-
-          ),
-          );
-          
-        
-      
-    
+              children: [Text("columna 1")
+              , Text("columna2")],
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
